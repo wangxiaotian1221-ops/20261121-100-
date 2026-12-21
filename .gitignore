@@ -1,0 +1,4 @@
+# 本地缓存 / 抓取中间产物（由工作流运行时生成，不提交）
+raw/
+data/trending_raw.json
+__pycache__/

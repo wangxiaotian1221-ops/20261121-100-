@@ -1,7 +1,8 @@
 {
  "summary": {
-  "generated_at": "2026-12-21 11:26:39 (UTC+8)",
-  "trending_fetched_at": "2026-12-21 11:26:39 +0800",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 11:59:34 (UTC+8)",
+  "trending_fetched_at": "2026-12-21 11:59:34 +0800",
   "source": "GitHub Trending (github.com/trending, since=weekly) 总榜 + 分语言榜",
   "metric": "stars this week（GitHub Trending 周榜展示的本周新增 star 数）",
   "pages_used": 41,

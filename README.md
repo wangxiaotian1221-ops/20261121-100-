@@ -1,21 +1,29 @@
 # GitHub 本周涨星最快 Top 100
 
-> 数据快照时间：**2026-12-21 11:26:39 +0800**（抓取时点）  
-> 榜单生成时间：2026-12-21 11:26:39 (UTC+8)
+> 榜单站（每天自动更新）：**https://wangxiaotian1221-ops.github.io/20261121-100-/**  
+> 数据快照：**2026-12-21 11:59:34 +0800**（抓取时点）　榜单生成：2026-12-21 11:59:34 (UTC+8)
 
 ## 这是什么
 
-本仓库收录 **最近一周 GitHub 上新增 star 最多的 100 个仓库**，按「本周新增 star」从高到低排序，数据来自 GitHub 官方 Trending 周榜页面（`stars this week` 字段）。
+每天自动抓取 **GitHub 官方 Trending 周榜**（总榜 + 40 个语言榜），按「本周新增 star（stars this week）」排出 **Top 100** 并归档；同时维护一份 **100 个仓库的「本期名单」**：每月 21 日检查一次，**掉出前 100 的移出名单，新进前 100 的补入**，记录在调仓日志里。
 
-## 统计口径
+## 自动更新规则
+
+| 项目 | 规则 |
+|---|---|
+| 每日更新 | 每天北京时间约 07:30 由 GitHub Actions 自动抓取并提交（`.github/workflows/update.yml`），当日快照归档到 `data/daily/` |
+| 月度调仓 | 每月 21 日：当日 Top 100 之外的名单成员 → 移出；当日 Top 100 里的新面孔 → 补入；两边数量相等，名单恒为 100 个 |
+| 名单起始 | 2026-12-21 的 Top 100 |
+| 下次检查 | **2027-01-21** |
+| 已调仓 | 0 次 |
+
+## 今日榜单
 
 - **指标**：stars this week（GitHub Trending 周榜展示的本周新增 star 数）
 - **候选池**：GitHub Trending 周榜总榜 + 40 个语言周榜，共 **535** 个去重候选仓库
 - **入榜门槛**：本周新增 star ≥ **358**
 - **入榜 100 个仓库本周合计新增 star**：**197,057**
 - **语言分布（前 8）**：Python（16）、TypeScript（13）、Rust（13）、JavaScript（9）、C++（7）、Kotlin（7）、Go（5）、C（5）
-
-## 榜单
 
 | # | 仓库 | 本周新增 Star | 总 Star | 语言 | 简介 |
 |---:|---|---:|---:|---|---|
@@ -120,31 +128,39 @@
 | 99 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 359 | 1,501 | Go | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A lo… |
 | 100 | [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) | 358 | 2,852 | TypeScript | Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and l… |
 
-## 局限与说明
+## 本期名单状态
 
-- **榜单为候选池内排名，不保证覆盖全站**：GitHub Trending 每个榜单只展示最靠前的若干个仓库（本快照每个页面 7~24 个不等），不在任何榜单页面出现的仓库不会进入候选池。
-- **数值是 GitHub 页面的展示值**：为动态统计的近似值，会随时间变化；本仓库保存的是抓取时点的快照，不构成实时数据。
-- **新仓库天然占优**：Trending 周榜偏重近期热度，刚发布或刚爆火的项目更容易上榜，不完全等同于长期增长能力。
-- **仅统计公开仓库**：私有仓库、被删除的仓库以及 Disabled 仓库不在榜单内。
-- **排序规则**：本周新增 star 降序；并列时按总 star 降序、仓库名升序。
+本期名单共 **100** 个仓库：今日仍在 Top 100 内 **100** 个，今日不在 Top 100 内 **0** 个（不在前 100 的会保留到下一次调仓日再决定去留）。
+
+暂无调仓记录，首次调仓检查日期：**2027-01-21**。
 
 ## 数据文件
 
 | 文件 | 说明 |
 |---|---|
-| [`data/top100.csv`](data/top100.csv) | 榜单表格（排名、仓库名、本周新增 star、总 star、fork 数、语言、简介、链接） |
-| [`data/top100.json`](data/top100.json) | 榜单 JSON（含统计口径与汇总字段） |
+| [`data/top100.csv`](data/top100.csv) | 今日榜单表格 |
+| [`data/top100.json`](data/top100.json) | 今日榜单 JSON（含统计口径） |
+| [`data/daily/`](data/daily/) | 每日 Top 100 快照归档（`YYYY-MM-DD.json`） |
+| [`data/tracked.json`](data/tracked.json) | 本期名单、下次调仓日期与历史调仓记录 |
+| [`docs/index.html`](docs/index.html) | 榜单站静态页面（GitHub Pages，读取 `docs/data/*.js`） |
 
 ## 复现方式
 
-数据是抓取时的快照，重新运行脚本会得到**当时最新**的周榜，不保证与本快照完全一致。脚本仅使用 Python 标准库，无需安装第三方依赖。
+脚本仅使用 Python 标准库，无需安装第三方依赖。重新运行会得到**当时最新**的周榜，不保证与当前快照完全一致。
 
 ```bash
-python scrape_trending.py   # 抓取 Trending 周榜总榜 + 40 个语言榜 -> raw/trending/*.html, data/trending_raw.json
-python build_top100.py      # 聚合排序并生成 README.md, data/top100.csv, data/top100.json
+python scrape_trending.py   # 抓取 Trending 周榜总榜 + 40 个语言榜 -> data/trending_raw.json
+python build_top100.py      # 生成今日榜单 / 调仓 / 站点数据 / README
 ```
 
-定时更新可用 GitHub Actions 或任意调度器按需执行上述两条命令（仓库内未内置 workflow）。
+## 局限与说明
+
+- **榜单为候选池内排名，不保证覆盖全站**：GitHub Trending 每个榜单只展示最靠前的若干个仓库（每个页面 7~24 个不等），不在任何榜单页面出现的仓库不会进入候选池。
+- **数值是 GitHub 页面的展示值**：为动态统计的近似值，会随时间变化；本仓库保存的是每次抓取时点的快照。
+- **新仓库天然占优**：Trending 周榜偏重近期热度，刚发布或刚爆火的项目更容易上榜，不完全等同于长期增长能力。
+- **仅统计公开仓库**：私有仓库、被删除的仓库不在榜单内。
+- **调仓只看当日 Top 100**：调仓日当天不在 Top 100 的成员会被移出，即使它只差一两名；规则严格执行，不做人工干预。
+- **排序规则**：本周新增 star 降序；并列时按总 star 降序、仓库名升序。
 
 ## 免责声明
 

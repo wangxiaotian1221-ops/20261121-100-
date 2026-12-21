@@ -1,0 +1,50 @@
+name: 每日更新榜单
+
+on:
+  schedule:
+    # GitHub Actions 使用 UTC 时间：23:30 UTC = 次日 07:30（北京时间）
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update.yml"
+      - "scrape_trending.py"
+      - "build_top100.py"
+      - "docs/index.html"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-leaderboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取 GitHub Trending 周榜
+        run: python scrape_trending.py
+
+      - name: 生成榜单 / 调仓 / 站点数据 / README
+        run: python build_top100.py
+
+      - name: 提交并推送变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "没有变更，跳过提交"
+          else
+            git commit -m "chore: 每日更新榜单 $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
