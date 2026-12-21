@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GitHub 本周涨星最快 Top 100 · 每日自动更新</title>
-<meta name="description" content="每天自动跟踪 GitHub Trending 周榜，按本周新增 star 排出 Top 100，并每月 21 日调仓：掉出前 100 的移出名单，新进前 100 的补入。">
+<meta name="description" content="每天自动跟踪 GitHub Trending 周榜，按本周新增 star 排出 Top 100，并每周一调仓：掉出前 100 的移出名单，新进前 100 的补入。">
 <style>
 :root{
   --bg:#f6f7fb; --surface:#ffffff; --surface-2:#f0f2f8; --border:#e3e6ef;
@@ -180,9 +180,9 @@ footer a:hover{color:var(--accent)}
 
 <main class="wrap">
   <section class="hero">
-    <span class="kicker"><span class="dot"></span>每天自动更新 · 每月 21 日调仓</span>
+    <span class="kicker"><span class="dot"></span>每天自动更新 · 每周一调仓</span>
     <h1>GitHub 本周<em>涨星最快</em>的 100 个仓库</h1>
-    <p class="lede">抓取 GitHub 官方 <b>Trending 周榜</b>（总榜 + 40 个语言榜），按 <b>stars this week</b> 排出每日 Top 100；同时维护一份 100 个仓库的「本期名单」——每月 21 日检查，<b>掉出前 100 的移出，新进前 100 的补入</b>。</p>
+    <p class="lede">抓取 GitHub 官方 <b>Trending 周榜</b>（总榜 + 40 个语言榜），按 <b>stars this week</b> 排出每日 Top 100；同时维护一份 100 个仓库的「本期名单」——每周一检查（自 2026-12-28 起），<b>掉出前 100 的移出，新进前 100 的补入</b>。</p>
     <div class="meta-row">
       <span class="meta-chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>数据快照 <b id="meta-fetched">—</b></span>
       <span class="meta-chip"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>候选池 <b id="meta-pool">—</b> 个仓库</span>
@@ -258,8 +258,8 @@ footer a:hover{color:var(--accent)}
     <div class="rule-box">
       <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></span>
       <div>
-        <h3>月度调仓规则</h3>
-        <p>每月 21 日自动检查：当日 Top 100 <b>之外</b>的名单成员移出，当日 Top 100 中<b>新出现</b>的仓库补入，移出与补入数量相等，名单始终保持 100 个。检查后进入下一个月的观察期。</p>
+        <h3>每周调仓规则</h3>
+        <p>每周一自动检查：当日 Top 100 <b>之外</b>的名单成员移出，当日 Top 100 中<b>新出现</b>的仓库补入，移出与补入数量相等，名单始终保持 100 个。检查后进入下一周的观察期。</p>
       </div>
     </div>
     <div class="cal" id="cal-log"></div>

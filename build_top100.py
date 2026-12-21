@@ -1,4 +1,4 @@
-"""汇总 Trending 周榜候选池 -> 每日榜单快照 + 月度调仓状态 + 站点数据 + README。
+"""汇总 Trending 周榜候选池 -> 每日榜单快照 + 每周调仓状态 + 站点数据 + README。
 
 流程（由 GitHub Actions 每天执行，也可本地手动执行）:
     python scrape_trending.py   # 抓取 GitHub Trending 周榜总榜 + 40 个语言榜 -> data/trending_raw.json
@@ -6,7 +6,7 @@
 
 核心规则:
 - 每天: 按「本周新增 star (stars this week)」排出当日 Top 100，归档到 data/daily/YYYY-MM-DD.json。
-- 本期名单 (cohort): 初始为 2026-12-21 的 Top 100；之后每月 21 日做一次调仓检查——
+- 本期名单 (cohort): 初始为 2026-12-21（周一）的 Top 100；之后每周一做一次调仓检查——
   当日 Top 100 之外的成员移出名单，当日 Top 100 中的新面孔补入，两边数量相等（名单恒为 100 个）。
 - 调仓记录保存在 data/tracked.json 的 rebalances 字段，并展示在站点「调仓记录」。
 """
@@ -25,16 +25,16 @@ DAILY = os.path.join(DATA, "daily")
 TZ = timezone(timedelta(hours=8))
 
 TOP_N = 100
-COHORT_START = date(2026, 12, 21)
+COHORT_START = date(2026, 12, 21)  # 周一，首个名单日
+CHECK_DAYS = 7  # 调仓检查间隔：每周一次（起始日为周一时，检查日即每周一）
 
 
 def now_bj():
     return datetime.now(TZ)
 
 
-def add_month(d):
-    y, m = (d.year + 1, 1) if d.month == 12 else (d.year, d.month + 1)
-    return date(y, m, min(d.day, calendar.monthrange(y, m)[1]))
+def advance_check(d):
+    return d + timedelta(days=CHECK_DAYS)
 
 
 def dump(path, obj, indent=1):
@@ -112,7 +112,7 @@ def new_member(it, first_added):
 
 
 # --------------------------------------------------------------------------
-# 2. 本期名单状态 + 月度调仓
+# 2. 本期名单状态 + 每周调仓
 # --------------------------------------------------------------------------
 def load_tracked():
     path = os.path.join(DATA, "tracked.json")
@@ -125,10 +125,23 @@ def load_tracked():
 def init_tracked(top_items, today):
     return {
         "cohort_start": today.isoformat(),
-        "next_rebalance": add_month(today).isoformat(),
+        "interval": "weekly",
+        "next_rebalance": advance_check(today).isoformat(),
         "members": [new_member(it, today.isoformat()) for it in top_items],
         "rebalances": [],
     }
+
+
+def ensure_weekly_schedule(tracked, today):
+    """旧状态（按月检查，next_rebalance=2027-01-21）迁移为每周检查。"""
+    if tracked.get("interval") == "weekly":
+        return
+    anchor = date.fromisoformat(tracked.get("cohort_start") or today.isoformat())
+    nxt = advance_check(anchor)
+    while nxt <= today:
+        nxt = advance_check(nxt)
+    tracked["interval"] = "weekly"
+    tracked["next_rebalance"] = nxt.isoformat()
 
 
 def maybe_rebalance(tracked, top_items, pool_by_lower, today):
@@ -183,9 +196,10 @@ def maybe_rebalance(tracked, top_items, pool_by_lower, today):
     }
     tracked["members"] = members
     tracked["rebalances"].append(record)
+    tracked["interval"] = "weekly"
     nxt = due
     while nxt <= today:
-        nxt = add_month(nxt)
+        nxt = advance_check(nxt)
     tracked["next_rebalance"] = nxt.isoformat()
     return True, record
 
@@ -246,16 +260,16 @@ def write_readme(summary, items, tracked_view, tracked, generated_at, site_url):
     L.append("")
     L.append("## 这是什么")
     L.append("")
-    L.append("每天自动抓取 **GitHub 官方 Trending 周榜**（总榜 + 40 个语言榜），按「本周新增 star（stars this week）」排出 **Top 100** 并归档；同时维护一份 **100 个仓库的「本期名单」**：每月 21 日检查一次，**掉出前 100 的移出名单，新进前 100 的补入**，记录在调仓日志里。")
+    L.append("每天自动抓取 **GitHub 官方 Trending 周榜**（总榜 + 40 个语言榜），按「本周新增 star（stars this week）」排出 **Top 100** 并归档；同时维护一份 **100 个仓库的「本期名单」**：**每周一**检查一次（自 2026-12-28 起），**掉出前 100 的移出名单，新进前 100 的补入**，记录在调仓日志里。")
     L.append("")
     L.append("## 自动更新规则")
     L.append("")
     L.append("| 项目 | 规则 |")
     L.append("|---|---|")
     L.append("| 每日更新 | 每天北京时间约 07:30 由 GitHub Actions 自动抓取并提交（`.github/workflows/update.yml`），当日快照归档到 `data/daily/` |")
-    L.append("| 月度调仓 | 每月 21 日：当日 Top 100 之外的名单成员 → 移出；当日 Top 100 里的新面孔 → 补入；两边数量相等，名单恒为 100 个 |")
-    L.append(f"| 名单起始 | {tracked['cohort_start']} 的 Top 100 |")
-    L.append(f"| 下次检查 | **{tracked['next_rebalance']}** |")
+    L.append("| 每周调仓 | 每周一（与名单起始日 2026-12-21 同为周一）：当日 Top 100 之外的名单成员 → 移出；当日 Top 100 里的新面孔 → 补入；两边数量相等，名单恒为 100 个 |")
+    L.append(f"| 名单起始 | {tracked['cohort_start']}（周一）的 Top 100 |")
+    L.append(f"| 下次检查 | **{tracked['next_rebalance']}**（周一） |")
     L.append(f"| 已调仓 | {len(reb)} 次 |")
     L.append("")
     L.append("## 今日榜单")
@@ -354,10 +368,11 @@ def main():
         "total_weekly_new_stars_in_top100": sum(i["weekly_new_stars"] for i in items),
     }
 
-    # --- 本期名单 & 月度调仓
+    # --- 本期名单 & 每周调仓
     tracked = load_tracked()
     if tracked is None or not tracked.get("members"):
         tracked = init_tracked(top_pool, COHORT_START)
+    ensure_weekly_schedule(tracked, today)
     rebalanced, record = maybe_rebalance(tracked, top_pool, pool_by_lower, today)
     tracked_view = build_tracked_view(tracked, ranked, pool_by_lower, today)
 
