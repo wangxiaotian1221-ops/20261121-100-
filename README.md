@@ -1,7 +1,7 @@
 # GitHub 本周涨星最快 Top 100
 
 > 榜单站（每天自动更新）：**https://wangxiaotian1221-ops.github.io/20261121-100-/**  
-> 数据快照：**2026-12-25 11:17:13 +0800**（抓取时点）　榜单生成：2026-12-25 11:17:13 (UTC+8)
+> 数据快照：**2026-12-26 11:14:36 +0800**（抓取时点）　榜单生成：2026-12-26 11:14:36 (UTC+8)
 
 ## 这是什么
 
@@ -21,116 +21,116 @@
 
 - **指标**：stars this week（GitHub Trending 周榜展示的本周新增 star 数）
 - **候选池**：GitHub Trending 周榜总榜 + 40 个语言周榜，共 **525** 个去重候选仓库
-- **入榜门槛**：本周新增 star ≥ **304**
-- **入榜 100 个仓库本周合计新增 star**：**169,799**
-- **语言分布（前 8）**：Python（16）、Rust（13）、TypeScript（12）、JavaScript（11）、Go（7）、C++（6）、Shell（5）、Swift（5）
+- **入榜门槛**：本周新增 star ≥ **309**
+- **入榜 100 个仓库本周合计新增 star**：**191,047**
+- **语言分布（前 8）**：Python（20）、Rust（14）、TypeScript（12）、JavaScript（9）、C++（6）、Swift（6）、Go（5）、Dart（4）
 
 | # | 仓库 | 本周新增 Star | 总 Star | 语言 | 简介 |
 |---:|---|---:|---:|---|---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 19,389 | 211,245 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex).… |
-| 2 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 11,887 | 36,288 | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
-| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 9,476 | 12,400 | TypeScript | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | 6,422 | 356,990 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
-| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 5,925 | 135,274 | Python | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, v… |
-| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 4,863 | 23,650 | Python | Autonomous Hacking Agent for Red Team |
-| 7 | [google-research/harness2](https://github.com/google-research/harness2) | 4,010 | 33,236 | Python |  |
-| 8 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 3,798 | 75,707 | HTML | from vibe coding to agentic engineering - practice makes claude perfect |
-| 9 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 3,757 | 14,235 | Rust | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rus… |
-| 10 | [anomalyco/rune](https://github.com/anomalyco/rune) | 3,444 | 14,497 | Rust | Rune: Native UI framework |
-| 11 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 3,417 | 25,013 | Rust | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on every… |
-| 12 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 3,416 | 10,214 | Python | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and Ope… |
-| 13 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,231 | 54,934 | Python | 3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local… |
-| 14 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 3,183 | 43,471 | Python | "Vibe-Trading: Your Personal Trading Agent" |
-| 15 | [MengTo/Skills](https://github.com/MengTo/Skills) | 3,135 | 13,916 | HTML | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At… |
-| 16 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 2,829 | 110,386 | Rust | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, a… |
-| 17 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 2,487 | 13,030 | Python | the LLM vulnerability scanner |
-| 18 | [openai/plugins](https://github.com/openai/plugins) | 2,416 | 13,085 | JavaScript | OpenAI Plugins |
-| 19 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 2,406 | 8,069 | Python | Skills for the Gemini API, SDK and model/agent interactions |
-| 20 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 2,375 | 236,049 | Rust | The open source coding agent. |
-| 21 | [immich-app/immich](https://github.com/immich-app/immich) | 2,210 | 123,917 | TypeScript | High performance self-hosted photo and video management solution. |
-| 22 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | 2,204 | 10,734 | Kotlin | A modern, cool, sleek music player. made with <3 |
-| 23 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 2,115 | 16,734 | Python | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.)… |
-| 24 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 2,094 | 12,712 | C++ | A high-performance distributed file system designed to address the challenges of AI training and in… |
-| 25 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 2,093 | 102,013 | Python | real time face swap and one-click video deepfake with only a single image |
-| 26 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 1,929 | 39,172 | C# | Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word,… |
-| 27 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 1,863 | 9,832 | C++ | Local inference engine optimized for NVIDIA Blackwell |
-| 28 | [commaai/openpilot](https://github.com/commaai/openpilot) | 1,845 | 66,765 | Python | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system… |
-| 29 | [earendil-works/pi](https://github.com/earendil-works/pi) | 1,825 | 129,459 | TypeScript | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 30 | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | 1,745 | 17,045 | TypeScript | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere i… |
-| 31 | [localsend/localsend](https://github.com/localsend/localsend) | 1,610 | 106,115 | Dart | An open-source cross-platform alternative to AirDrop |
-| 32 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | 1,402 | 24,015 | Rust | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
-| 33 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | 1,384 | 5,957 | Rust | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for y… |
-| 34 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | 1,357 | 6,413 | Rust | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, sy… |
-| 35 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 1,198 | 1,406 | JavaScript | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portabl… |
-| 36 | [dnshe/DNSHE-FreeDomains](https://github.com/dnshe/DNSHE-FreeDomains) | 1,171 | 26,822 | JavaScript | 🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180… |
-| 37 | [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 1,114 | 69,006 | PowerShell | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
-| 38 | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | 1,095 | 7,773 | JavaScript | All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, cal… |
-| 39 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | 1,090 | 122,569 | JavaScript | JavaScript 3D Library. |
-| 40 | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | 1,076 | 42,298 | JavaScript | GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese) |
-| 41 | [google/skills](https://github.com/google/skills) | 1,076 | 27,496 | Python | Agent Skills for Google products and technologies |
-| 42 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 1,064 | 140,590 | C++ | LLM inference in C/C++ |
-| 43 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 1,036 | 7,958 | HTML | UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow. |
-| 44 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 979 | 3,894 | Rust | A fast, native Microsoft Teams chat client. |
-| 45 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | 959 | 4,924 | Kotlin | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding,… |
-| 46 | [ollama/ollama](https://github.com/ollama/ollama) | 949 | 191,303 | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other model… |
-| 47 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 944 | 2,161 | Go | Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead o… |
-| 48 | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | 938 | 66,624 | PowerShell | A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and… |
-| 49 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | 916 | 3,446 | C | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keep… |
-| 50 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 903 | 19,639 | Swift | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
-| 51 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 876 | 15,337 | Swift | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's mas… |
-| 52 | [t8y2/motty](https://github.com/t8y2/motty) | 861 | 5,538 | Go | SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on… |
-| 53 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 856 | 44,337 | Shell | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coo… |
-| 54 | [trycua/cua](https://github.com/trycua/cua) | 854 | 37,032 | Rust | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, e… |
-| 55 | [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 791 | 37,738 | Kotlin | Using system APIs directly with adb/root privileges from normal apps through a Java process started… |
-| 56 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 750 | 161,992 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| 57 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 711 | 41,358 | Go | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories… |
-| 58 | [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | 685 | 8,937 | TypeScript | BookOrbit: Your Reading Space |
-| 59 | [tw93/Mole](https://github.com/tw93/Mole) | 680 | 79,007 | Shell | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, p… |
-| 60 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 677 | 4,434 | Java | Open, Multi-modal Catalog for Data & AI |
-| 61 | [rust-lang/rust](https://github.com/rust-lang/rust) | 675 | 122,033 | Rust | Empowering everyone to build reliable and efficient software. |
-| 62 | [antirez/ds4](https://github.com/antirez/ds4) | 666 | 25,281 | C | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
-| 63 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 663 | 146,449 | HTML | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev |
-| 64 | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) | 663 | 5,433 | Python | The agent skills I use every day. Works with Claude Code and Codex. |
-| 65 | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | 659 | 7,322 | TypeScript | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents |
-| 66 | [godotengine/godot](https://github.com/godotengine/godot) | 608 | 122,748 | C++ | Godot Engine – Multi-platform 2D and 3D game engine |
-| 67 | [pascalorg/editor](https://github.com/pascalorg/editor) | 584 | 26,850 | TypeScript | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. |
-| 68 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | 582 | 20,746 | Python | Wan: Open and Advanced Large-Scale Video Generative Models |
-| 69 | [vitejs/vite](https://github.com/vitejs/vite) | 576 | 85,017 | TypeScript | Next generation frontend tooling. It's fast! |
-| 70 | [incoai/splash](https://github.com/incoai/splash) | 560 | 4,938 | C++ | A local inference engine for Apple silicon, built around the model. |
-| 71 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 547 | 121,676 | Swift |  This project is dedicated to collecting high-quality macOS software and organizing them systemati… |
-| 72 | [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr) | 544 | 2,045 | C | ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into… |
-| 73 | [greensock/GSAP](https://github.com/greensock/GSAP) | 540 | 32,988 | JavaScript | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript… |
-| 74 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 529 | 175,661 | JavaScript | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projec… |
-| 75 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | 468 | 1,358 | Kotlin | Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS,… |
-| 76 | [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) | 455 | 1,391 | Python | Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot… |
-| 77 | [juliangarnier/anime](https://github.com/juliangarnier/anime) | 451 | 76,472 | JavaScript | JavaScript animation engine |
-| 78 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 433 | 2,543 | C# | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reloa… |
-| 79 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 428 | 43,837 | Zig | Lightpanda: the headless browser designed for AI and automation |
-| 80 | [directus/directus](https://github.com/directus/directus) | 426 | 39,440 | TypeScript | The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or app… |
-| 81 | [golang/go](https://github.com/golang/go) | 413 | 138,524 | Go | The Go programming language |
-| 82 | [Javis603/token-monitor](https://github.com/Javis603/token-monitor) | 412 | 4,941 | JavaScript | Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions acro… |
-| 83 | [apple/container](https://github.com/apple/container) | 401 | 52,792 | Swift | A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is… |
-| 84 | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 397 | 110,483 | Jupyter Notebook | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
-| 85 | [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 363 | 38,231 | Lua |  |
-| 86 | [oven-sh/bun](https://github.com/oven-sh/bun) | 356 | 97,515 | Rust | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one |
-| 87 | [gofiber/fiber](https://github.com/gofiber/fiber) | 353 | 41,192 | Go | ⚡️ Express inspired web framework written in Go |
-| 88 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 351 | 90,356 | JavaScript | web development for the rest of us |
-| 89 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 348 | 191,586 | Shell | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ con… |
-| 90 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 343 | 30,794 | Java | PDF Parser for AI-ready data. Open-source. |
-| 91 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 332 | 54,794 | TypeScript | Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills,… |
-| 92 | [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 330 | 23,039 | Dart | Get Android app updates straight from the source. |
-| 93 | [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | 330 | 15,119 | TypeScript | Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment… |
-| 94 | [open-saas-directory/awesome-native-macosx-apps](https://github.com/open-saas-directory/awesome-native-macosx-apps) | 326 | 2,966 | Shell | Discover the best mac apps |
-| 95 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | 325 | 78,696 | Python | Examples and guides for using the OpenAI API |
-| 96 | [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks) | 321 | 3,694 | Go | Find leaked secrets everywhere. |
-| 97 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 318 | 38,730 | Java | Open Source Identity and Access Management For Modern Applications and Services |
-| 98 | [mw00/project-maya](https://github.com/mw00/project-maya) | 315 | 4,474 | C++ | Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB… |
-| 99 | [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) | 313 | 6,953 | Swift | Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads a… |
-| 100 | [builtbybel/Bloatynosy](https://github.com/builtbybel/Bloatynosy) | 304 | 6,325 | C# | The Windows debloater. |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 19,413 | 213,589 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex).… |
+| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 14,902 | 77,912 | Dart | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 3 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 11,506 | 37,474 | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| 4 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 9,306 | 13,035 | TypeScript | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 5 | [google/GNM](https://github.com/google/GNM) | 7,767 | 9,845 | Python | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 6,250 | 171,894 | Python | An AI skill that provides design intelligence for building professional UI/UX across multiple platf… |
+| 7 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 6,021 | 135,679 | Python | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, v… |
+| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | 5,798 | 357,557 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| 9 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 4,978 | 11,669 | Python | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and Ope… |
+| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 4,169 | 14,485 | Rust | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rus… |
+| 11 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 4,118 | 24,000 | Python | Autonomous Hacking Agent for Red Team |
+| 12 | [google-research/harness2](https://github.com/google-research/harness2) | 3,811 | 33,361 | Python |  |
+| 13 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 3,482 | 43,747 | Python | "Vibe-Trading: Your Personal Trading Agent" |
+| 14 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,351 | 55,073 | Python | 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local… |
+| 15 | [MengTo/Skills](https://github.com/MengTo/Skills) | 3,196 | 14,059 | HTML | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At… |
+| 16 | [anomalyco/rune](https://github.com/anomalyco/rune) | 2,885 | 14,701 | Rust | Rune: Native UI framework |
+| 17 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 2,869 | 110,465 | Rust | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, a… |
+| 18 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 2,788 | 75,926 | HTML | from vibe coding to agentic engineering - practice makes claude perfect |
+| 19 | [Ikaleio/dubias](https://github.com/Ikaleio/dubias) | 2,773 | 7,631 | TypeScript | Model fingerprint detection with a shared Web and Bun CLI reference bank |
+| 20 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 2,749 | 102,312 | Python | real time face swap and one-click video deepfake with only a single image |
+| 21 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 2,675 | 13,259 | Python | the LLM vulnerability scanner |
+| 22 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 2,339 | 236,374 | Rust | The open source coding agent. |
+| 23 | [immich-app/immich](https://github.com/immich-app/immich) | 2,295 | 124,132 | TypeScript | High performance self-hosted photo and video management solution. |
+| 24 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | 2,157 | 10,975 | Kotlin | A modern, cool, sleek music player. made with <3 |
+| 25 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 2,137 | 12,816 | C++ | A high-performance distributed file system designed to address the challenges of AI training and in… |
+| 26 | [earendil-works/pi](https://github.com/earendil-works/pi) | 2,118 | 129,709 | TypeScript | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 27 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 2,029 | 39,489 | C# | Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word,… |
+| 28 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 1,810 | 8,227 | Python | Skills for the Gemini API, SDK and model/agent interactions |
+| 29 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 1,750 | 10,047 | C++ | Local inference engine optimized for NVIDIA Blackwell |
+| 30 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 1,690 | 16,881 | Python | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.)… |
+| 31 | [localsend/localsend](https://github.com/localsend/localsend) | 1,637 | 106,316 | Dart | An open-source cross-platform alternative to AirDrop |
+| 32 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 1,511 | 41,399 | Python | Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the officia… |
+| 33 | [google/skills](https://github.com/google/skills) | 1,436 | 27,670 | Python | Agent Skills for Google products and technologies |
+| 34 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | 1,435 | 24,108 | Rust | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
+| 35 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | 1,293 | 6,034 | Rust | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for y… |
+| 36 | [openai/plugins](https://github.com/openai/plugins) | 1,245 | 13,188 | JavaScript | OpenAI Plugins |
+| 37 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 1,184 | 1,414 | JavaScript | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portabl… |
+| 38 | [dnshe/DNSHE-FreeDomains](https://github.com/dnshe/DNSHE-FreeDomains) | 1,170 | 26,966 | JavaScript | 🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180… |
+| 39 | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | 1,138 | 7,869 | JavaScript | All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, cal… |
+| 40 | [commaai/openpilot](https://github.com/commaai/openpilot) | 1,137 | 66,804 | Python | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system… |
+| 41 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | 1,100 | 122,699 | JavaScript | JavaScript 3D Library. |
+| 42 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | 1,100 | 3,800 | C | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keep… |
+| 43 | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | 1,072 | 42,433 | JavaScript | GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese) |
+| 44 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | 1,047 | 8,062 | HTML | UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow. |
+| 45 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | 1,009 | 8,592 | TypeScript | A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary proces… |
+| 46 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 996 | 2,245 | Go | Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead o… |
+| 47 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | 966 | 5,033 | Kotlin | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding,… |
+| 48 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 934 | 30,340 | Python | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of al… |
+| 49 | [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) | 922 | 69,066 | PowerShell | Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates |
+| 50 | [ollama/ollama](https://github.com/ollama/ollama) | 910 | 191,414 | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other model… |
+| 51 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 852 | 44,458 | Shell | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coo… |
+| 52 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | 820 | 19,725 | Swift | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
+| 53 | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | 782 | 7,451 | TypeScript | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents |
+| 54 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 759 | 162,096 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| 55 | [pydantic/monty](https://github.com/pydantic/monty) | 756 | 10,257 | Rust | A secure Python sandbox, written in Rust, for code written by AI. |
+| 56 | [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) | 739 | 66,738 | PowerShell | A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and… |
+| 57 | [rust-lang/rust](https://github.com/rust-lang/rust) | 679 | 122,111 | Rust | Empowering everyone to build reliable and efficient software. |
+| 58 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | 671 | 15,339 | Swift | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's mas… |
+| 59 | [DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence) | 617 | 2,073 | Rust | A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders,… |
+| 60 | [antirez/ds4](https://github.com/antirez/ds4) | 607 | 25,299 | C | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| 61 | [godotengine/godot](https://github.com/godotengine/godot) | 600 | 122,826 | C++ | Godot Engine – Multi-platform 2D and 3D game engine |
+| 62 | [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | 598 | 8,977 | TypeScript | BookOrbit: Your Reading Space |
+| 63 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | 597 | 20,837 | Python | Wan: Open and Advanced Large-Scale Video Generative Models |
+| 64 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 596 | 4,444 | Java | Open, Multi-modal Catalog for Data & AI |
+| 65 | [vitejs/vite](https://github.com/vitejs/vite) | 589 | 85,046 | TypeScript | Next generation frontend tooling. It's fast! |
+| 66 | [incoai/splash](https://github.com/incoai/splash) | 563 | 5,005 | C++ | A local inference engine for Apple silicon, built around the model. |
+| 67 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 562 | 81,697 | C | OBS Studio - Free and open source software for live streaming and screen recording |
+| 68 | [FxEmbed/FxEmbed](https://github.com/FxEmbed/FxEmbed) | 562 | 6,723 | TypeScript | Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Disc… |
+| 69 | [pascalorg/editor](https://github.com/pascalorg/editor) | 553 | 26,885 | TypeScript | Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. |
+| 70 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | 544 | 121,744 | Swift |  This project is dedicated to collecting high-quality macOS software and organizing them systemati… |
+| 71 | [greensock/GSAP](https://github.com/greensock/GSAP) | 539 | 33,044 | JavaScript | GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript… |
+| 72 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 535 | 175,671 | JavaScript | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projec… |
+| 73 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | 515 | 30,462 | Python | Data validation using Python type hints |
+| 74 | [ESPARGOS/esp-sdr](https://github.com/ESPARGOS/esp-sdr) | 497 | 2,068 | C | ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into… |
+| 75 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | 474 | 1,378 | Kotlin | Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS,… |
+| 76 | [wuwangzhang1216/congcong-school](https://github.com/wuwangzhang1216/congcong-school) | 465 | 1,984 | Swift | 给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。 |
+| 77 | [mzzvxm/LARecomp](https://github.com/mzzvxm/LARecomp) | 444 | 888 | C++ | A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK. |
+| 78 | [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | 418 | 22,690 | Dart | PiliPlus |
+| 79 | [golang/go](https://github.com/golang/go) | 412 | 138,564 | Go | The Go programming language |
+| 80 | [apple/container](https://github.com/apple/container) | 409 | 52,814 | Swift | A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is… |
+| 81 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | 407 | 43,869 | Zig | Lightpanda: the headless browser designed for AI and automation |
+| 82 | [ZSeven-W/op-studio](https://github.com/ZSeven-W/op-studio) | 406 | 8,059 | Rust | OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes an… |
+| 83 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 405 | 41,384 | Go | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories… |
+| 84 | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 382 | 110,517 | Jupyter Notebook | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step |
+| 85 | [oven-sh/bun](https://github.com/oven-sh/bun) | 368 | 97,544 | Rust | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one |
+| 86 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 367 | 90,391 | JavaScript | web development for the rest of us |
+| 87 | [t3dotgg/tstack](https://github.com/t3dotgg/tstack) | 356 | 5,464 | Python | The agent skills I use every day. Works with Claude Code and Codex. |
+| 88 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 353 | 30,803 | Java | PDF Parser for AI-ready data. Open-source. |
+| 89 | [cube-js/cube](https://github.com/cube-js/cube) | 345 | 21,793 | Rust | 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics |
+| 90 | [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) | 334 | 38,262 | Lua |  |
+| 91 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 333 | 191,622 | Shell | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ con… |
+| 92 | [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 325 | 23,082 | Dart | Get Android app updates straight from the source. |
+| 93 | [omlahore/RemoveMacAI](https://github.com/omlahore/RemoveMacAI) | 321 | 6,973 | Swift | Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads a… |
+| 94 | [builtbybel/Bloatynosy](https://github.com/builtbybel/Bloatynosy) | 321 | 6,336 | C# | The Windows debloater. |
+| 95 | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | 320 | 13,597 | C++ | A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable… |
+| 96 | [opengeos/RustGIS](https://github.com/opengeos/RustGIS) | 320 | 3,696 | Rust | A fast, free and open-source GIS in pure Rust. |
+| 97 | [pytorch/pytorch](https://github.com/pytorch/pytorch) | 317 | 106,368 | Python | Tensors and Dynamic neural networks in Python with strong GPU acceleration |
+| 98 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | 316 | 91,052 | Go | The world’s fastest framework for building websites. |
+| 99 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 314 | 38,750 | Java | Open Source Identity and Access Management For Modern Applications and Services |
+| 100 | [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | 309 | 15,143 | TypeScript | Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment… |
 
 ## 本期名单状态
 
-本期名单共 **100** 个仓库：今日仍在 Top 100 内 **49** 个，今日不在 Top 100 内 **51** 个（不在前 100 的会保留到下一次调仓日再决定去留）。
+本期名单共 **100** 个仓库：今日仍在 Top 100 内 **39** 个，今日不在 Top 100 内 **61** 个（不在前 100 的会保留到下一次调仓日再决定去留）。
 
 暂无调仓记录，首次调仓检查日期：**2026-12-28**。
 
