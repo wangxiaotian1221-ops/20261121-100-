@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26 11:14:36 (UTC+8)",
+ "generated_at": "2026-12-27 10:43:42 (UTC+8)",
  "cohort_start": "2026-12-21",
  "next_rebalance": "2026-12-28",
  "cohort_size": 100,
- "in_top100_count": 39,
+ "in_top100_count": 31,
  "rebalance_count": 0,
  "rebalances": [],
  "members": [
@@ -14,11 +14,11 @@
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "first_added": "2026-12-21",
    "today_pool_rank": 1,
-   "today_weekly_new_stars": 19413,
-   "today_total_stars": 213589,
+   "today_weekly_new_stars": 19236,
+   "today_total_stars": 215380,
    "in_today_top100": true,
    "today_top100_rank": 1,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "Ray-lea/Argus",
@@ -27,11 +27,11 @@
    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
    "first_added": "2026-12-21",
    "today_pool_rank": 3,
-   "today_weekly_new_stars": 11506,
-   "today_total_stars": 37474,
+   "today_weekly_new_stars": 11333,
+   "today_total_stars": 38778,
    "in_today_top100": true,
    "today_top100_rank": 3,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "Leonxlnx/cinetic",
@@ -40,11 +40,11 @@
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "first_added": "2026-12-21",
    "today_pool_rank": 4,
-   "today_weekly_new_stars": 9306,
-   "today_total_stars": 13035,
+   "today_weekly_new_stars": 8807,
+   "today_total_stars": 13785,
    "in_today_top100": true,
    "today_top100_rank": 4,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "mattpocock/skills",
@@ -52,25 +52,12 @@
    "language": "Shell",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "first_added": "2026-12-21",
-   "today_pool_rank": 8,
-   "today_weekly_new_stars": 5798,
-   "today_total_stars": 357557,
+   "today_pool_rank": 9,
+   "today_weekly_new_stars": 5364,
+   "today_total_stars": 358107,
    "in_today_top100": true,
-   "today_top100_rank": 8,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "fastrepl/anarlog",
-   "url": "https://github.com/fastrepl/anarlog",
-   "language": "Rust",
-   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 10,
-   "today_weekly_new_stars": 4169,
-   "today_total_stars": 14485,
-   "in_today_top100": true,
-   "today_top100_rank": 10,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 9,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "BitterSecurity/Decepticon",
@@ -78,12 +65,25 @@
    "language": "Python",
    "description": "Autonomous Hacking Agent for Red Team",
    "first_added": "2026-12-21",
+   "today_pool_rank": 10,
+   "today_weekly_new_stars": 3921,
+   "today_total_stars": 24574,
+   "in_today_top100": true,
+   "today_top100_rank": 10,
+   "last_seen": "2026-12-27"
+  },
+  {
+   "full_name": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "language": "Rust",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "first_added": "2026-12-21",
    "today_pool_rank": 11,
-   "today_weekly_new_stars": 4118,
-   "today_total_stars": 24000,
+   "today_weekly_new_stars": 3827,
+   "today_total_stars": 14683,
    "in_today_top100": true,
    "today_top100_rank": 11,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "google-research/harness2",
@@ -91,12 +91,12 @@
    "language": "Python",
    "description": "",
    "first_added": "2026-12-21",
-   "today_pool_rank": 12,
-   "today_weekly_new_stars": 3811,
-   "today_total_stars": 33361,
+   "today_pool_rank": 14,
+   "today_weekly_new_stars": 3219,
+   "today_total_stars": 33585,
    "in_today_top100": true,
-   "today_top100_rank": 12,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 14,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "MengTo/Skills",
@@ -105,11 +105,11 @@
    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "first_added": "2026-12-21",
    "today_pool_rank": 15,
-   "today_weekly_new_stars": 3196,
-   "today_total_stars": 14059,
+   "today_weekly_new_stars": 3007,
+   "today_total_stars": 14207,
    "in_today_top100": true,
    "today_top100_rank": 15,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "shanraisshan/claude-code-best-practice",
@@ -117,12 +117,12 @@
    "language": "HTML",
    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
    "first_added": "2026-12-21",
-   "today_pool_rank": 18,
-   "today_weekly_new_stars": 2788,
-   "today_total_stars": 75926,
+   "today_pool_rank": 24,
+   "today_weekly_new_stars": 2180,
+   "today_total_stars": 76183,
    "in_today_top100": true,
-   "today_top100_rank": 18,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 24,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "realidkroo/Mochy-Music",
@@ -130,12 +130,12 @@
    "language": "Kotlin",
    "description": "A modern, cool, sleek music player. made with <3",
    "first_added": "2026-12-21",
-   "today_pool_rank": 24,
-   "today_weekly_new_stars": 2157,
-   "today_total_stars": 10975,
+   "today_pool_rank": 26,
+   "today_weekly_new_stars": 2165,
+   "today_total_stars": 11273,
    "in_today_top100": true,
-   "today_top100_rank": 24,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 26,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "deepseek-ai/3FS",
@@ -143,51 +143,12 @@
    "language": "C++",
    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "first_added": "2026-12-21",
-   "today_pool_rank": 25,
-   "today_weekly_new_stars": 2137,
-   "today_total_stars": 12816,
-   "in_today_top100": true,
-   "today_top100_rank": 25,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "google-gemini/gemini-skills",
-   "url": "https://github.com/google-gemini/gemini-skills",
-   "language": "Python",
-   "description": "Skills for the Gemini API, SDK and model/agent interactions",
-   "first_added": "2026-12-21",
    "today_pool_rank": 28,
-   "today_weekly_new_stars": 1810,
-   "today_total_stars": 8227,
+   "today_weekly_new_stars": 2021,
+   "today_total_stars": 12891,
    "in_today_top100": true,
    "today_top100_rank": 28,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "jesdga95/basalt",
-   "url": "https://github.com/jesdga95/basalt",
-   "language": "C++",
-   "description": "Local inference engine optimized for NVIDIA Blackwell",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 29,
-   "today_weekly_new_stars": 1750,
-   "today_total_stars": 10047,
-   "in_today_top100": true,
-   "today_top100_rank": 29,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "0x4m4/hexstrike-ai",
-   "url": "https://github.com/0x4m4/hexstrike-ai",
-   "language": "Python",
-   "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 30,
-   "today_weekly_new_stars": 1690,
-   "today_total_stars": 16881,
-   "in_today_top100": true,
-   "today_top100_rank": 30,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "localsend/localsend",
@@ -195,64 +156,12 @@
    "language": "Dart",
    "description": "An open-source cross-platform alternative to AirDrop",
    "first_added": "2026-12-21",
-   "today_pool_rank": 31,
-   "today_weekly_new_stars": 1637,
-   "today_total_stars": 106316,
+   "today_pool_rank": 29,
+   "today_weekly_new_stars": 1673,
+   "today_total_stars": 106545,
    "in_today_top100": true,
-   "today_top100_rank": 31,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "openai/plugins",
-   "url": "https://github.com/openai/plugins",
-   "language": "JavaScript",
-   "description": "OpenAI Plugins",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 36,
-   "today_weekly_new_stars": 1245,
-   "today_total_stars": 13188,
-   "in_today_top100": true,
-   "today_top100_rank": 36,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "HiveForensics-AI/knolo-core",
-   "url": "https://github.com/HiveForensics-AI/knolo-core",
-   "language": "JavaScript",
-   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 37,
-   "today_weekly_new_stars": 1184,
-   "today_total_stars": 1414,
-   "in_today_top100": true,
-   "today_top100_rank": 37,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "dnshe/DNSHE-FreeDomains",
-   "url": "https://github.com/dnshe/DNSHE-FreeDomains",
-   "language": "JavaScript",
-   "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 38,
-   "today_weekly_new_stars": 1170,
-   "today_total_stars": 26966,
-   "in_today_top100": true,
-   "today_top100_rank": 38,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "commaai/openpilot",
-   "url": "https://github.com/commaai/openpilot",
-   "language": "Python",
-   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 40,
-   "today_weekly_new_stars": 1137,
-   "today_total_stars": 66804,
-   "in_today_top100": true,
-   "today_top100_rank": 40,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 29,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "Gamer92000/echo-dot-assist",
@@ -260,12 +169,38 @@
    "language": "C",
    "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
    "first_added": "2026-12-21",
+   "today_pool_rank": 34,
+   "today_weekly_new_stars": 1405,
+   "today_total_stars": 4081,
+   "in_today_top100": true,
+   "today_top100_rank": 34,
+   "last_seen": "2026-12-27"
+  },
+  {
+   "full_name": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "language": "Python",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "first_added": "2026-12-21",
+   "today_pool_rank": 35,
+   "today_weekly_new_stars": 1373,
+   "today_total_stars": 8320,
+   "in_today_top100": true,
+   "today_top100_rank": 35,
+   "last_seen": "2026-12-27"
+  },
+  {
+   "full_name": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "language": "JavaScript",
+   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "first_added": "2026-12-21",
    "today_pool_rank": 42,
-   "today_weekly_new_stars": 1100,
-   "today_total_stars": 3800,
+   "today_weekly_new_stars": 1086,
+   "today_total_stars": 1420,
    "in_today_top100": true,
    "today_top100_rank": 42,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "maboloshi/github-chinese",
@@ -274,11 +209,24 @@
    "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
    "first_added": "2026-12-21",
    "today_pool_rank": 43,
-   "today_weekly_new_stars": 1072,
-   "today_total_stars": 42433,
+   "today_weekly_new_stars": 1083,
+   "today_total_stars": 42598,
    "in_today_top100": true,
    "today_top100_rank": 43,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
+  },
+  {
+   "full_name": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "language": "JavaScript",
+   "description": "OpenAI Plugins",
+   "first_added": "2026-12-21",
+   "today_pool_rank": 44,
+   "today_weekly_new_stars": 1039,
+   "today_total_stars": 13274,
+   "in_today_top100": true,
+   "today_top100_rank": 44,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "HuskerMinion/techo5",
@@ -287,24 +235,24 @@
    "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
    "first_added": "2026-12-21",
    "today_pool_rank": 46,
-   "today_weekly_new_stars": 996,
-   "today_total_stars": 2245,
+   "today_weekly_new_stars": 1029,
+   "today_total_stars": 2311,
    "in_today_top100": true,
    "today_top100_rank": 46,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
-   "full_name": "sudiptacmd/homedroid",
-   "url": "https://github.com/sudiptacmd/homedroid",
-   "language": "Kotlin",
-   "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+   "full_name": "ollama/ollama",
+   "url": "https://github.com/ollama/ollama",
+   "language": "Go",
+   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "first_added": "2026-12-21",
-   "today_pool_rank": 47,
-   "today_weekly_new_stars": 966,
-   "today_total_stars": 5033,
+   "today_pool_rank": 48,
+   "today_weekly_new_stars": 926,
+   "today_total_stars": 191531,
    "in_today_top100": true,
-   "today_top100_rank": 47,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 48,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "ChrisTitusTech/winutil",
@@ -313,24 +261,11 @@
    "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
    "first_added": "2026-12-21",
    "today_pool_rank": 49,
-   "today_weekly_new_stars": 922,
-   "today_total_stars": 69066,
+   "today_weekly_new_stars": 918,
+   "today_total_stars": 69169,
    "in_today_top100": true,
    "today_top100_rank": 49,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "ollama/ollama",
-   "url": "https://github.com/ollama/ollama",
-   "language": "Go",
-   "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 50,
-   "today_weekly_new_stars": 910,
-   "today_total_stars": 191414,
-   "in_today_top100": true,
-   "today_top100_rank": 50,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "xtool-org/xtool",
@@ -339,11 +274,11 @@
    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
    "first_added": "2026-12-21",
    "today_pool_rank": 52,
-   "today_weekly_new_stars": 820,
-   "today_total_stars": 19725,
+   "today_weekly_new_stars": 842,
+   "today_total_stars": 19856,
    "in_today_top100": true,
    "today_top100_rank": 52,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "open-webui/open-webui",
@@ -351,12 +286,12 @@
    "language": "Svelte",
    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
    "first_added": "2026-12-21",
-   "today_pool_rank": 54,
-   "today_weekly_new_stars": 759,
-   "today_total_stars": 162096,
+   "today_pool_rank": 53,
+   "today_weekly_new_stars": 780,
+   "today_total_stars": 162198,
    "in_today_top100": true,
-   "today_top100_rank": 54,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 53,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "Raphire/Win11Debloat",
@@ -365,37 +300,11 @@
    "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.",
    "first_added": "2026-12-21",
    "today_pool_rank": 56,
-   "today_weekly_new_stars": 739,
-   "today_total_stars": 66738,
+   "today_weekly_new_stars": 642,
+   "today_total_stars": 66831,
    "in_today_top100": true,
    "today_top100_rank": 56,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "seemoo-lab/openhaystack",
-   "url": "https://github.com/seemoo-lab/openhaystack",
-   "language": "Swift",
-   "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 58,
-   "today_weekly_new_stars": 671,
-   "today_total_stars": 15339,
-   "in_today_top100": true,
-   "today_top100_rank": 58,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "antirez/ds4",
-   "url": "https://github.com/antirez/ds4",
-   "language": "C",
-   "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 60,
-   "today_weekly_new_stars": 607,
-   "today_total_stars": 25299,
-   "in_today_top100": true,
-   "today_top100_rank": 60,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "godotengine/godot",
@@ -403,25 +312,12 @@
    "language": "C++",
    "description": "Godot Engine – Multi-platform 2D and 3D game engine",
    "first_added": "2026-12-21",
-   "today_pool_rank": 61,
-   "today_weekly_new_stars": 600,
-   "today_total_stars": 122826,
+   "today_pool_rank": 58,
+   "today_weekly_new_stars": 622,
+   "today_total_stars": 122920,
    "in_today_top100": true,
-   "today_top100_rank": 61,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "bookorbit/bookorbit",
-   "url": "https://github.com/bookorbit/bookorbit",
-   "language": "TypeScript",
-   "description": "BookOrbit: Your Reading Space",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 62,
-   "today_weekly_new_stars": 598,
-   "today_total_stars": 8977,
-   "in_today_top100": true,
-   "today_top100_rank": 62,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 58,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "Wan-Video/Wan2.2",
@@ -429,25 +325,12 @@
    "language": "Python",
    "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
    "first_added": "2026-12-21",
-   "today_pool_rank": 63,
-   "today_weekly_new_stars": 597,
-   "today_total_stars": 20837,
+   "today_pool_rank": 59,
+   "today_weekly_new_stars": 601,
+   "today_total_stars": 20926,
    "in_today_top100": true,
-   "today_top100_rank": 63,
-   "last_seen": "2026-12-26"
-  },
-  {
-   "full_name": "unitycatalog/unitycatalog",
-   "url": "https://github.com/unitycatalog/unitycatalog",
-   "language": "Java",
-   "description": "Open, Multi-modal Catalog for Data & AI",
-   "first_added": "2026-12-21",
-   "today_pool_rank": 64,
-   "today_weekly_new_stars": 596,
-   "today_total_stars": 4444,
-   "in_today_top100": true,
-   "today_top100_rank": 64,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 59,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "jaywcjlove/awesome-mac",
@@ -455,25 +338,38 @@
    "language": "Swift",
    "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
    "first_added": "2026-12-21",
-   "today_pool_rank": 70,
-   "today_weekly_new_stars": 544,
-   "today_total_stars": 121744,
+   "today_pool_rank": 61,
+   "today_weekly_new_stars": 572,
+   "today_total_stars": 121835,
    "in_today_top100": true,
-   "today_top100_rank": 70,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 61,
+   "last_seen": "2026-12-27"
   },
   {
-   "full_name": "Mahmud0808/TeleDrive",
-   "url": "https://github.com/Mahmud0808/TeleDrive",
-   "language": "Kotlin",
-   "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
+   "full_name": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "language": "C",
+   "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
    "first_added": "2026-12-21",
-   "today_pool_rank": 75,
-   "today_weekly_new_stars": 474,
-   "today_total_stars": 1378,
+   "today_pool_rank": 68,
+   "today_weekly_new_stars": 538,
+   "today_total_stars": 25311,
    "in_today_top100": true,
-   "today_top100_rank": 75,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 68,
+   "last_seen": "2026-12-27"
+  },
+  {
+   "full_name": "seemoo-lab/openhaystack",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "language": "Swift",
+   "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+   "first_added": "2026-12-21",
+   "today_pool_rank": 73,
+   "today_weekly_new_stars": 470,
+   "today_total_stars": 15360,
+   "in_today_top100": true,
+   "today_top100_rank": 73,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "lightpanda-io/browser",
@@ -481,25 +377,25 @@
    "language": "Zig",
    "description": "Lightpanda: the headless browser designed for AI and automation",
    "first_added": "2026-12-21",
-   "today_pool_rank": 81,
-   "today_weekly_new_stars": 407,
-   "today_total_stars": 43869,
+   "today_pool_rank": 80,
+   "today_weekly_new_stars": 395,
+   "today_total_stars": 43887,
    "in_today_top100": true,
-   "today_top100_rank": 81,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 80,
+   "last_seen": "2026-12-27"
   },
   {
-   "full_name": "aquasecurity/trivy",
-   "url": "https://github.com/aquasecurity/trivy",
-   "language": "Go",
-   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "full_name": "Mahmud0808/TeleDrive",
+   "url": "https://github.com/Mahmud0808/TeleDrive",
+   "language": "Kotlin",
+   "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
    "first_added": "2026-12-21",
-   "today_pool_rank": 83,
-   "today_weekly_new_stars": 405,
-   "today_total_stars": 41384,
+   "today_pool_rank": 90,
+   "today_weekly_new_stars": 333,
+   "today_total_stars": 1396,
    "in_today_top100": true,
-   "today_top100_rank": 83,
-   "last_seen": "2026-12-26"
+   "today_top100_rank": 90,
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "Flowseal/zapret-discord-youtube",
@@ -507,11 +403,24 @@
    "language": "Lua",
    "description": "",
    "first_added": "2026-12-21",
-   "today_pool_rank": 90,
-   "today_weekly_new_stars": 334,
-   "today_total_stars": 38262,
+   "today_pool_rank": 96,
+   "today_weekly_new_stars": 307,
+   "today_total_stars": 38293,
    "in_today_top100": true,
-   "today_top100_rank": 90,
+   "today_top100_rank": 96,
+   "last_seen": "2026-12-27"
+  },
+  {
+   "full_name": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "language": "Python",
+   "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "first_added": "2026-12-21",
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
+   "today_total_stars": 16881,
+   "in_today_top100": false,
+   "today_top100_rank": null,
    "last_seen": "2026-12-26"
   },
   {
@@ -554,6 +463,19 @@
    "last_seen": "2026-12-21"
   },
   {
+   "full_name": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "language": "Go",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "first_added": "2026-12-21",
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
+   "today_total_stars": 41384,
+   "in_today_top100": false,
+   "today_top100_rank": null,
+   "last_seen": "2026-12-26"
+  },
+  {
    "full_name": "arjun988/blender-skills",
    "url": "https://github.com/arjun988/blender-skills",
    "language": "TypeScript",
@@ -565,6 +487,19 @@
    "in_today_top100": false,
    "today_top100_rank": null,
    "last_seen": "2026-12-22"
+  },
+  {
+   "full_name": "bookorbit/bookorbit",
+   "url": "https://github.com/bookorbit/bookorbit",
+   "language": "TypeScript",
+   "description": "BookOrbit: Your Reading Space",
+   "first_added": "2026-12-21",
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
+   "today_total_stars": 8977,
+   "in_today_top100": false,
+   "today_top100_rank": null,
+   "last_seen": "2026-12-26"
   },
   {
    "full_name": "CapSoftware/Cap",
@@ -591,6 +526,19 @@
    "in_today_top100": false,
    "today_top100_rank": null,
    "last_seen": "2026-12-23"
+  },
+  {
+   "full_name": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "language": "Python",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "first_added": "2026-12-21",
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
+   "today_total_stars": 66804,
+   "in_today_top100": false,
+   "today_top100_rank": null,
+   "last_seen": "2026-12-26"
   },
   {
    "full_name": "daijro/camoucat",
@@ -630,6 +578,19 @@
    "in_today_top100": false,
    "today_top100_rank": null,
    "last_seen": "2026-12-22"
+  },
+  {
+   "full_name": "dnshe/DNSHE-FreeDomains",
+   "url": "https://github.com/dnshe/DNSHE-FreeDomains",
+   "language": "JavaScript",
+   "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
+   "first_added": "2026-12-21",
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
+   "today_total_stars": 26966,
+   "in_today_top100": false,
+   "today_top100_rank": null,
+   "last_seen": "2026-12-26"
   },
   {
    "full_name": "flectar/mail",
@@ -702,8 +663,8 @@
    "language": "Go",
    "description": "⚡️ Express inspired web framework written in Go",
    "first_added": "2026-12-21",
-   "today_pool_rank": 178,
-   "today_weekly_new_stars": 130,
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
    "today_total_stars": 41198,
    "in_today_top100": false,
    "today_top100_rank": null,
@@ -765,11 +726,24 @@
    "full_name": "Javis603/token-monitor",
    "url": "https://github.com/Javis603/token-monitor",
    "language": "JavaScript",
-   "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+   "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
    "first_added": "2026-12-21",
-   "today_pool_rank": 104,
-   "today_weekly_new_stars": 284,
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
    "today_total_stars": 4964,
+   "in_today_top100": false,
+   "today_top100_rank": null,
+   "last_seen": "2026-12-26"
+  },
+  {
+   "full_name": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "language": "C++",
+   "description": "Local inference engine optimized for NVIDIA Blackwell",
+   "first_added": "2026-12-21",
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
+   "today_total_stars": 10047,
    "in_today_top100": false,
    "today_top100_rank": null,
    "last_seen": "2026-12-26"
@@ -1001,8 +975,8 @@
    "language": "Shell",
    "description": "Discover the best mac apps",
    "first_added": "2026-12-21",
-   "today_pool_rank": 159,
-   "today_weekly_new_stars": 157,
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
    "today_total_stars": 2970,
    "in_today_top100": false,
    "today_top100_rank": null,
@@ -1066,12 +1040,12 @@
    "language": "C",
    "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
    "first_added": "2026-12-21",
-   "today_pool_rank": 116,
-   "today_weekly_new_stars": 233,
-   "today_total_stars": 3583,
+   "today_pool_rank": 140,
+   "today_weekly_new_stars": 180,
+   "today_total_stars": 3591,
    "in_today_top100": false,
    "today_top100_rank": null,
-   "last_seen": "2026-12-26"
+   "last_seen": "2026-12-27"
   },
   {
    "full_name": "qbittorrent/qBittorrent",
@@ -1152,6 +1126,19 @@
    "last_seen": "2026-12-21"
   },
   {
+   "full_name": "sudiptacmd/homedroid",
+   "url": "https://github.com/sudiptacmd/homedroid",
+   "language": "Kotlin",
+   "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+   "first_added": "2026-12-21",
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
+   "today_total_stars": 5033,
+   "in_today_top100": false,
+   "today_top100_rank": null,
+   "last_seen": "2026-12-26"
+  },
+  {
    "full_name": "termux/termux-app",
    "url": "https://github.com/termux/termux-app",
    "language": "Java",
@@ -1217,6 +1204,19 @@
    "last_seen": "2026-12-24"
   },
   {
+   "full_name": "unitycatalog/unitycatalog",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "language": "Java",
+   "description": "Open, Multi-modal Catalog for Data & AI",
+   "first_added": "2026-12-21",
+   "today_pool_rank": 108,
+   "today_weekly_new_stars": 258,
+   "today_total_stars": 4457,
+   "in_today_top100": false,
+   "today_top100_rank": null,
+   "last_seen": "2026-12-27"
+  },
+  {
    "full_name": "wshobson/agents",
    "url": "https://github.com/wshobson/agents",
    "language": "Python",
@@ -1274,8 +1274,8 @@
    "language": "C#",
    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
    "first_added": "2026-12-21",
-   "today_pool_rank": 109,
-   "today_weekly_new_stars": 266,
+   "today_pool_rank": null,
+   "today_weekly_new_stars": null,
    "today_total_stars": 2564,
    "in_today_top100": false,
    "today_top100_rank": null,
